@@ -739,7 +739,7 @@
     - cail
 
 - date: 2026-09-28
-  type: article
+  type: journal
   status: published
   authors: <b>Guest, O.</b>, Blokpoel, M., & van Rooij, I.
   title: 'What the Func? Multiple Realizability Need not be Vague'
@@ -788,20 +788,17 @@
     - cail
 
 - date: 2026-12-16
-  type: article
+  type: journal
   status: published
   authors: Ray, I. & <b>Guest, O.</b>
   title: 'Contra Literacy-Laundering: Mechanistic Critical AI Literacy'
   # doi: 10.5281/zenodo.21222978
-  doi : 10.1007/s43681-026-01549-7
+  doi: 10.1007/s43681-026-01549-7
   pdf: https://zenodo.org/records/21222978/files/RayGuest2026.pdf?download=1
-  server: Zenodo
-  journal:  AI and Ethics
+  journal: AI and Ethics
   selected: 0.5
   tags:
     - cail
-  
-
 
 - date: 2026-09-11
   type: preprint
@@ -813,3 +810,4 @@
   server: Zenodo
   selected: 1
   tags:
+    - meta 
