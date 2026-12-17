@@ -1,6 +1,16 @@
-  <ul>
+{% assign track_year = 0 %}
+{% assign current_year = 'now' | date: "%Y" %}
+
+<ul>
   {% for publication in include.publications %}
 
+  
+    {% assign year = publication.date | date: "%Y"  %}
+    {% if track_year != year %}
+      {% if include.print_year %}<h4 class="year-header">{{ year }}</h4>{% endif %}
+      {% assign track_year = year %}
+    {% endif %}
+  
 
     <li class="item">
 
@@ -40,6 +50,10 @@
           
         </span> 
     </li>
+
+
+
     {% endfor %}
+    {% if include.print_year %}<div class="bottom-adjust"></div>{% endif %}
   </ul>
 

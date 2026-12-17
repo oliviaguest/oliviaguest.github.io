@@ -176,11 +176,19 @@ a.lighter  {
 
 .text-col {
     columns: 2;
+    /* column-gap: 10rem; */
+}
+
+.bottom-adjust {
+    height: 70rem;
 }
 
 @media screen and (max-width: 900px) {
      .container {
         max-width: 60rem;
+    }
+    .bottom-adjust {
+        display: none;
     }
     .text-col {
         columns: 1;
@@ -274,6 +282,15 @@ h2#related a:hover{
     padding-top: 1rem;
     padding-bottom: 2rem;
     font-size: 90%;
+}
+
+h4.year-header {
+    font-weight: 500;
+    margin-left: -4rem;
+    font-size: medium;
+    color: light-dark(var(--light-shadow), var(--dark-shadow));
+
+
 }
 
 a {

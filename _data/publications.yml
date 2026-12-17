@@ -293,7 +293,7 @@
   # pdf: /doc/ErscoiKleinherenbrinkGuest2023.pdf
   pdf: https://osf.io/download/svjz6/?revision=7
   server: SocArXiv
-  selected: 0.5
+  selected: 1
   tags:
     - crit
     - cail
@@ -787,7 +787,7 @@
   tags:
     - cail
 
-- date: 2026-12-16
+- date: 2027-01-01
   type: journal
   status: published
   authors: Ray, I. & <b>Guest, O.</b>
